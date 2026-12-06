@@ -1,0 +1,3 @@
+java -jar moon-lab.jar --story   Сценарий по отрывку
+java -jar moon-lab.jar 10114     Случайный сценарий с фиксированным ключом
+java -jar moon-lab.jar           Новый случайный сценарий

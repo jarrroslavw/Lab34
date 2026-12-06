@@ -1,0 +1,12 @@
+.idea/
+*.iml
+out/
+build/
+test-build/
+*.class
+*.jar
+/moon-lab/report.html
+/moon-lab/README.txt
+/moon-lab/docs/assignment.txt
+/moon-lab/docs/ai-comparison.txt
+/moon-lab/Run-Story.cmd

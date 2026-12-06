@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="626" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 626" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="626"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-626)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 102,502 L 102,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 302,502 L 302,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 502,502 L 502,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 702,502 L 702,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 902,502 L 902,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 102,517 L 902,517 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 502,517 L 502,534 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="502 541, 496 529, 508 529" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 816,450 L 788,450 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="788 450, 796 454, 796 446" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 302,412 L 302,373 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 302,373 L 748,373 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 748,373 L 748,347 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="748 347, 744 355, 752 355" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 502,412 L 502,347 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="502 347, 498 355, 506 355" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 918,310 L 994,310 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 994,310 L 994,576 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 994,576 L 978,576 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="978 576, 989 581, 989 571" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 339,295 L 240,295 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="339 295, 330 300, 321 295, 330 290" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="248" y="302" style="font-family: Consolas, monospace; font-size: 11px;fill: rgb(7%,42%,39%); stroke:none;" transform="translate(0,604) scale(1,-1)">0..*</text>
+			<path d="M 596,284 L 690,284 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="596 284, 605 289, 614 284, 605 279" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<text x="675" y="291" style="font-family: Consolas, monospace; font-size: 11px;fill: rgb(7%,42%,39%); stroke:none;" transform="translate(0,582) scale(1,-1)">1</text>
+			<path d="M 429,230 L 429,198 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="429 198, 425 206, 433 206" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 240,158 L 288,158 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="288 158, 280 162, 280 154" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 801,230 L 801,198 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="801 198, 797 206, 805 206" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<text x="811" y="209" style="font-family: Consolas, monospace; font-size: 11px;fill: rgb(7%,42%,39%); stroke:none;" transform="translate(0,418) scale(1,-1)">throws</text>
+			<path d="M 240,45 L 288,45 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="288 45, 280 49, 280 41" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 400,72 L 400,96 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 400,96 L 132,96 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 132,96 L 132,112 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="132 112, 128 104, 136 104" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<path d="M 558,45 L 628,45 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 628,45 L 628,249 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<path d="M 628,249 L 596,249 Z" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; stroke-dasharray: 5, 4;"/>
+			<polygon points="596 249, 604 253, 604 245" style="stroke: rgb(7%,42%,39%); stroke-linecap: butt; stroke-width: 1.6; fill: rgb(7%,42%,39%); fill-rule: evenodd;"/>
+			<rect x="392" y="541" width="220" height="77" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="393" y="591" width="218" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="419.12109375" y="600" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,1200) scale(1,-1)">«abstract»  CrewMember</text>
+			<text x="402" y="573" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,1146) scale(1,-1)">- name: String</text>
+			<path d="M 392,566 L 612,566 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="402" y="552" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,1104) scale(1,-1)">~ act(): String {abstract}</text>
+			<rect x="807" y="547" width="171" height="66" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="808" y="586" width="169" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="816.26220703125" y="595" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,1190) scale(1,-1)">«interface»  Repairable</text>
+			<text x="817" y="568" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,1136) scale(1,-1)">+ repair(): boolean</text>
+			<rect x="16" y="412" width="172" height="90" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="17" y="475" width="170" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="69.0302734375" y="484" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,968) scale(1,-1)">Navigator</text>
+			<text x="26" y="457" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,914) scale(1,-1)">- calculated: boolean</text>
+			<path d="M 16,450 L 188,450 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="26" y="436" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,872) scale(1,-1)">~ act(): String</text>
+			<rect x="216" y="412" width="172" height="90" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="217" y="475" width="170" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="286.71826171875" y="484" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,968) scale(1,-1)">Pilot</text>
+			<text x="226" y="457" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,914) scale(1,-1)">- airlock: Airlock</text>
+			<path d="M 216,450 L 388,450 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="226" y="436" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,872) scale(1,-1)">~ act(): String</text>
+			<rect x="416" y="412" width="172" height="90" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="417" y="475" width="170" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="473.12158203125" y="484" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,968) scale(1,-1)">Engineer</text>
+			<text x="426" y="457" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,914) scale(1,-1)">- rocket: Rocket</text>
+			<path d="M 416,450 L 588,450 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="426" y="436" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,872) scale(1,-1)">~ act(): String</text>
+			<rect x="616" y="412" width="172" height="90" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="617" y="475" width="170" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="664.62109375" y="484" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,968) scale(1,-1)">Cosmonaut</text>
+			<text x="626" y="457" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,914) scale(1,-1)">- health: Health</text>
+			<path d="M 616,450 L 788,450 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="626" y="436" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,872) scale(1,-1)">~ act(): String</text>
+			<text x="626" y="421" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,842) scale(1,-1)">~ recover(): boolean</text>
+			<rect x="816" y="412" width="172" height="90" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="817" y="475" width="170" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="879.41064453125" y="484" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,968) scale(1,-1)">Doctor</text>
+			<text x="826" y="457" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,914) scale(1,-1)">- patient: Cosmonaut</text>
+			<path d="M 816,450 L 988,450 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="826" y="436" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,872) scale(1,-1)">~ act(): String</text>
+			<rect x="17" y="230" width="223" height="117" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="320" width="221" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="97.2939453125" y="329" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,658) scale(1,-1)">Spacesuit</text>
+			<text x="27" y="302" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,604) scale(1,-1)">- callsign: String</text>
+			<text x="27" y="287" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,574) scale(1,-1)">- pressureKpa: int</text>
+			<text x="27" y="272" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,544) scale(1,-1)">- inspection: Inspection</text>
+			<path d="M 17,265 L 240,265 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="27" y="251" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,502) scale(1,-1)">~ inspect(): Inspection</text>
+			<rect x="339" y="230" width="257" height="117" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="340" y="320" width="255" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="444.8662109375" y="329" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,658) scale(1,-1)">Rocket</text>
+			<text x="349" y="302" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,604) scale(1,-1)">- damage: Damage</text>
+			<text x="349" y="287" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,574) scale(1,-1)">- stowedSuits: ArrayList&lt;Spacesuit&gt;</text>
+			<path d="M 339,280 L 596,280 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="349" y="266" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,532) scale(1,-1)">~ sustain(Damage): void</text>
+			<text x="349" y="251" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,502) scale(1,-1)">~ unloadSpacesuits(): List&lt;Spacesuit&gt;</text>
+			<rect x="690" y="230" width="228" height="117" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="691" y="320" width="226" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="780.76123046875" y="329" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,658) scale(1,-1)">Airlock</text>
+			<text x="700" y="302" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,604) scale(1,-1)">- state: State</text>
+			<path d="M 690,295 L 918,295 Z" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 0.55;"/>
+			<text x="700" y="281" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,562) scale(1,-1)">~ open(): boolean</text>
+			<text x="700" y="266" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,532) scale(1,-1)">+ repair(): boolean</text>
+			<text x="700" y="251" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,502) scale(1,-1)">~ isClosed(): boolean</text>
+			<rect x="17" y="112" width="223" height="86" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="171" width="221" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="59.65869140625" y="180" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,360) scale(1,-1)">«record»  Conditions</text>
+			<text x="27" y="153" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,306) scale(1,-1)">damage: Damage</text>
+			<text x="27" y="138" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,276) scale(1,-1)">reservePressureKpa: int</text>
+			<text x="27" y="123" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,246) scale(1,-1)">neznaikaWillFaint: boolean</text>
+			<rect x="288" y="112" width="270" height="86" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="289" y="171" width="268" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="337.9130859375" y="180" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,360) scale(1,-1)">«record»  Rocket.Damage</text>
+			<text x="298" y="153" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,306) scale(1,-1)">orientation: Orientation</text>
+			<text x="298" y="138" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,276) scale(1,-1)">tailLost, portholeBroken: boolean</text>
+			<text x="298" y="123" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,246) scale(1,-1)">mainEngineDamaged, driveBroken: boolean</text>
+			<rect x="690" y="129" width="228" height="69" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="691" y="171" width="226" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="709.70166015625" y="180" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,360) scale(1,-1)">«checked»  AirlockException</text>
+			<text x="700" y="153" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,306) scale(1,-1)">+ getMessage(): String</text>
+			<rect x="17" y="9" width="223" height="63" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="18" y="45" width="221" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="111.81005859375" y="54" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,108) scale(1,-1)">Main</text>
+			<text x="27" y="27" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,54) scale(1,-1)">+ main(String[]): void</text>
+			<rect x="288" y="9" width="270" height="63" rx="5" ry="5" style="stroke: rgb(79%,85%,87%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="289" y="45" width="268" height="26" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="394.87353515625" y="54" style="font-family: Segoe UI, Arial, sans-serif; font-weight: 700; font-size: 14px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,108) scale(1,-1)">Scenario</text>
+			<text x="298" y="27" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,54) scale(1,-1)">~ play(Conditions, Consumer): void</text>
+			<text x="690" y="93" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,186) scale(1,-1)">State     CLOSED · JAMMED · OPEN</text>
+			<text x="690" y="77" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,154) scale(1,-1)">Health    WELL · SAD · FAINTED · RECOVERED</text>
+			<text x="690" y="61" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,122) scale(1,-1)">Inspection UNTESTED · READY · LEAK</text>
+			<text x="690" y="45" style="font-family: Consolas, monospace; font-size: 12px;fill: rgb(7%,16%,26%); stroke:none;" transform="translate(0,90) scale(1,-1)">Orientation UPRIGHT · ON_SIDE</text>
+		</g>
+	</g>
+</svg>
